@@ -3,6 +3,286 @@
   "specFingerprint": "13d11737bda1181cba479049b4464dfc9f85dee8b2b8f9334abc729cc4eac096",
   "artifacts": [
     {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/generated/AdminOperations.java",
+      "sha256": "a52aa03e4a48c3d63e8439e329f008ae1dfcf3a580080348961fe0205c9e6a29"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/generated/CoreOperations.java",
+      "sha256": "8bbc6fbfcf3600c0b21116de43f5d7ecdc165f5864802bb5dc2a9204e472aeb2"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/generated/ErrorCatalog.java",
+      "sha256": "e322c10d3180a8b28564aad547550d77d387487dee0ac51e47c89c3a1b70ffd5"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/generated/StreamPaySpec.java",
+      "sha256": "6bdc5ab06882f8f332ec3c6c4fac130aeeaa195bdbf49d95aca3615102c0d208"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/AdminAction.java",
+      "sha256": "1c6fafdc2312029c82eb03ed3d63a04391765757814e0b302d726505d1b837eb"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/Advance.java",
+      "sha256": "c04e7b93d60c894a24d20a47e39eda7a82cfeb2b1c4329087d33ee4b6cb7a235"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/BatchEntry.java",
+      "sha256": "118a262b01f355966185c382951decc49ae8fbb9e7adbe0edc2b2d5effcda322"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/ConditionAttestation.java",
+      "sha256": "44f2b34ee753b77300c0fed9ed0d2b4c5ce8eb57fbaf53ed0ccb0dac4d439320"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/ConditionPredicate.java",
+      "sha256": "5ac5ce6f7a7f50851586774e6fb18542a6eaaeae7b2293ad017963442d8e74e6"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/ConditionStatus.java",
+      "sha256": "5ec29654d192b4e7480439e3766cad381dd37bd1eaa25e3a4d64ae62ad22392f"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/Dispute.java",
+      "sha256": "da703ade926b59cd5ced40ff72f8578377d4128d465f9b29232501d0f3b15228"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/ExportPhase.java",
+      "sha256": "e22ffd1d5b608a9cdb5cec00a794c454b0a4fb26de6b3de1361979963e9bb028"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/ExportSession.java",
+      "sha256": "f4b29bc92dcf6fb6c6ad1b84a5772a49006aa859500e0d792ffbead8ccfb1e9a"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/FeeScan.java",
+      "sha256": "fb6a35c2cdd6326f2a2720d481a1605b981f7b0d500306cf065a957dfa38da5f"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/GovernanceAction.java",
+      "sha256": "2b457da041422ccc13850fb8466d6a424246e27778c8ed1652e8820479d4ebf5"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/HookEventClass.java",
+      "sha256": "12421ded6e27137e3207a7013da8210ec8f035c57761e8dccea21b3325107a27"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/HookFailurePolicy.java",
+      "sha256": "326a3cd007ee47472d34f71d8c40f38a66046961519a9cf8f80ca8ed0080ae77"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/ImportPhase.java",
+      "sha256": "0f9b1e5e5a633c1ab2dde063577b5ebc66dcfdc434cc0225659f859ab545f9bf"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/ImportSession.java",
+      "sha256": "51c2ec2325e0ad918ab03e2810516f5f0a470188756dd7fa55d48e634c15f66b"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/IntentStatus.java",
+      "sha256": "06592b8e7cb6f4db18951aefc003496eca5e3615f47f2542f60434f2cc2758df"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/LineageChild.java",
+      "sha256": "8a31f8840ea2c2288f00efa9b74a7016237789a8c4243de9bea6133f78d4b1f2"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/LineageInput.java",
+      "sha256": "10e09dd2d63602b79d727ea8fb0233e6a20fd43638e5a819cec2788d610eef70"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/MigrationGlobals.java",
+      "sha256": "455001f506d5e113c8a22ebb8cc987e6d4530b44ddc4d73242649c9be4a83a33"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/MigrationProof.java",
+      "sha256": "4560ffda51443fa1f6ea0b7ded70902494a6955419938ac5a1de94bd7b070a55"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/MigrationRecord.java",
+      "sha256": "8b4d5c87e2a0dd26cdb5e2dd7b36658dff6df1ed6c0949ac5d422c0077e80bd7"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/MigrationStatus.java",
+      "sha256": "9d5eeb737ddcb976fa54f3f132c5a588fedf7c9cb4c282ebf4b8735ea841e152"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/OracleConfig.java",
+      "sha256": "504d17545a367e874d6a52188260367d82e1085a831bd7922abe21ed248c2bb0"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/OracleReport.java",
+      "sha256": "c28e1c6349fe4a824d5849aeaf3b44c2a5e25ece49b902e499d9375a5df51555"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/OwnershipRole.java",
+      "sha256": "9d3a1a35f21fc75f16aa9bc2ddc76f7fc0dbef7f933d27ef9fd3ba110cabf067"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/PendingOwnership.java",
+      "sha256": "01c9d07721d0fadabdd94e5c49eac902412a7a8263cf5f642b8911eb85b9471f"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/PendingRateChange.java",
+      "sha256": "bac32db0930a5abb385ff829d9ced30c9b2049debc35ee6afc431d5d084ba61e"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/PendingSenderTransfer.java",
+      "sha256": "8c54122cfacf5b94bca9b21dabc06688237a1352e32ce3943716ec3f42fe1232"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/PendingUpgrade.java",
+      "sha256": "704fc15a0eb6aedcd33ba06ed1896789790a8aaa64c8e26da911949760f88afd"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/PeriodSpend.java",
+      "sha256": "e62b02d27d44118337e32d05924d8eb7648aff837fa64d81e83b80e8d0202170"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/Proposal.java",
+      "sha256": "8b5f73a0fcc58e1ef588b6c1e5a252f45d29f42f32db46d893363d42e7db56b1"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/QueuedAssetChange.java",
+      "sha256": "b2777208d12ede59d5a82169300805055fac6d86762b3d55159968980a83f5ef"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/RateChangeResult.java",
+      "sha256": "5c608039234959d3967511a182b50c6bfb63b745f4e9d2b7607770a0d03fd71d"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/RateSegment.java",
+      "sha256": "9a3c5e7fd4db60ce1009b471901b8221e8605c2eb870399b5e8b1e0bf8772d1e"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/ReceivablesConfig.java",
+      "sha256": "1008ee27e53dffd9e146856f6448e2304ffdd5a01f012b8861bd421da20decb7"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/ReputationRecord.java",
+      "sha256": "a3a1881010ee7b27ae2d60213bb52d09df3353735c1cc9ae95adf46766344bcc"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/ReputationView.java",
+      "sha256": "d3b809a2e643b676c91632dc653930d2c31f6ab3ed9a92e1499cc58e4e768f75"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/ResolvedTime.java",
+      "sha256": "90ac3c5b788e378e4e3683803e81a80c4d80fd8053641261e2468834d1c9141e"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/ScheduledIntent.java",
+      "sha256": "d8b326b8dcbfca2a38d9addc24c099a89d091911cfbe6504b88228e4dd7a439c"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/SenderHistory.java",
+      "sha256": "d93c419961eb5d3e082210f5ef65941fdf8d3bde6fe9adb2fcc225460def0d59"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/SenderTransferRecord.java",
+      "sha256": "865ad8d2d929c735d3439f8734e7ef10d369b03966950e20be871f4f4b19e99d"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/SponsorConfig.java",
+      "sha256": "6bc0abd8a39c406c4d9226d9934819ac862399165d25bc3f92ce2315b6e889af"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/Stream.java",
+      "sha256": "ad8f1cd90a08e7f5886cfaad6c2b52dd1d04d971fb13b8469dbef0d603e98141"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/StreamCondition.java",
+      "sha256": "c5ab2fb62cf8eace8d59f6dbabe920549280d04bdbd579a3d35a655b4116d665"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/StreamFeeRecord.java",
+      "sha256": "673b1c563e3966679a40acb21e4f42cecfed91a6233e9f23d3b1259408bacfc7"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/StreamHook.java",
+      "sha256": "789a6376d678fee7a06dc8351a7ee3fd8e15a9b37f3e15642e50dd0febb5e584"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/StreamInput.java",
+      "sha256": "2c5cf33042f9793696867fedcf86ecc7e7fffb21818e8bb182e1014684468a95"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/StreamLineage.java",
+      "sha256": "3723d8d59922da92475a5a16dcc550ac135679c5e66b13f8e5feeda722c79354"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/StreamPayEvents.java",
+      "sha256": "39284122c2424a714bbae119e3c5a4e2f4b766a121389fee8569ac02b6a3277a"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/StreamPolicy.java",
+      "sha256": "96b048a05598d5749b6a3e849dcdf83de864df390f144664ac67dc23f27d9434"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/StreamStatus.java",
+      "sha256": "786242f9e40481c78dfdc9943a40f84ac93a2e51ace75b07855bf65df779f6a3"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/StreamSwap.java",
+      "sha256": "14a821b23077ba0b6a0cbac7375d8223b15be3d2c9cc733cb295943224003444"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/StreamTemplate.java",
+      "sha256": "f594b71f36f60b66dfc75599b8daee4a333b8610fc963f01c684ae0d4344b62c"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/StreamVersionReport.java",
+      "sha256": "6cec4dc890115d11c2d396cbbd798b166ad360aba87b3c2f94f7ec87eff90154"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/SwapStatus.java",
+      "sha256": "95ca93891c097e3d6ad4beaebed7c66a8997d0b0aedac11f32feb158325cc025"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/TemplateLineage.java",
+      "sha256": "8b62560114e6f19aade65b8e8fa89ff5113b406b4b3d5233ef2650e7ca176b00"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/TemplatePage.java",
+      "sha256": "de803fb1c247a7376c0efd610387146ed685497fddddbc8b0b1171449cfe9b8d"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/TemplateRegistryEntry.java",
+      "sha256": "a14976e94b461085474f2ca75b5ed8d0866e729ebb26a477c6ce68b1ea70886c"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/TemplateStatus.java",
+      "sha256": "326576b81e89089c670e5e897a209e2906432ab060254ed19ebeb62bced51e24"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/Treasury.java",
+      "sha256": "de9307db221bb96b5859c9940a4183f720663588e77977fd96232f4b929676bb"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/TreasuryStatus.java",
+      "sha256": "5c0ceac9f37299d732b60baa7533154442f337b5ac6b6a2cf83d5202f2cc2e22"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/VestingKind.java",
+      "sha256": "774d4ac892d74224ce420506c6a2a1f982d834b96fd0249158a410ba31e595a3"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/VestingScheduleDescriptor.java",
+      "sha256": "ff9073854cbe99175324b6ff68347a201f946d84b307e1820d115a1aa070e4b5"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/VestingTemplate.java",
+      "sha256": "447c50b31690650273ee1847f105741e3d54a05ba73a794f2fb10dcdd1ad5039"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/WithdrawEntry.java",
+      "sha256": "6027752c2618b80db759953f039b5601f62da4d607846c281867974487503d50"
+    },
+    {
+      "path": "sdks/java/src/main/java/com/streampay/sdk/model/WithdrawOutcome.java",
+      "sha256": "6b5d288348e51b1e7e8832fc9e4bbb65f12db70f6c252bd279b71eb830259eb7"
+    },
+    {
       "path": "sdks/python/src/streampay/_generated.py",
       "sha256": "9d41a5dd84f31d6c9f0a144b56e7d89aa8d05a624b0437a8aefc6335cb2a4a45"
     },
@@ -23,5 +303,5 @@
       "sha256": "00c802f4b27b33e5f73c91516af764afb20d38955bc001525cdea48e8861649f"
     }
   ],
-  "sha256": "1f4b1f54c2483d153685faf9890724454cc66253fe64d0e71bd6eae0830a3f34"
+  "sha256": "e363f5f844bd58c91eb316fcb0fa1f4bf69893ae03aea23a32700f4d44283de0"
 }
